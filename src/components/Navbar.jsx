@@ -1,5 +1,6 @@
 function Navbar(){
     return(
+        
         <div className="nav-container">
         <nav>
             <ul className="nav-list">
