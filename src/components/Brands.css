@@ -1,0 +1,27 @@
+.trusted-container {
+  background: #000; /* black background */
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+  font-family: "Newsreader", serif; /* adjust font if needed */
+}
+
+/* Heading with gradient */
+.trusted-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #00c3a5, #0078ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subheading */
+.trusted-subheading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #fff;
+}

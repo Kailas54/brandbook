@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+.heading-container{
+    text-align: center;
+}
+
+.main-heading{
+    color: aliceblue;
+    margin-top: -380px;
+    text-align: left;
+    align-items: center;
+    justify-items: center;
+    font-family: "Newsreader", serif;
+    margin-left: 50%;
+}
+
+.main-heading span{
+    color: #00ffff;
+    font-family: "Birthstone", cursive;
+    font-size: 1.5em;
+    
+}
+
+.sub-heading{
+    color: #fff;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.2em;
+    font-family: "Sour Gummy", cursive;
+    margin-left: 170px;
+    width : 500px;
+}
+
+.sec{
+    color: #fff;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1em;
+    font-family: "Montserrat", sans-serif;
+    margin-left: 150px;
+    width : 500px;
+}
+
+.para{
+    margin-left: -300px;
+    max-width: 400px;
+}
+.expl{
+    color: #fff;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.1em;
+    font-family: "Funnel Display", sans-serif;
+    text-align: justify;
+    padding-left: -20px;
+    margin-left: 20px;
+    max-width: 400px;
+}
+
+.model-container{
+   z-index: 9999;
+   position: absolute;
+}

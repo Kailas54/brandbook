@@ -1,0 +1,43 @@
+.ai-container {
+  background: #000; /* black background */
+  text-align: center;
+  padding: 100px 20px;
+  color: #fff;
+  font-family: "Newsreader", serif; /* or any preferred font */
+}
+
+/* Main heading */
+.ai-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Gradient text for AI-Powered */
+.gradient-text {
+  background: linear-gradient(90deg, #00c3a5, #0078ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subheading */
+.ai-subheading {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 30px;
+  line-height: 1.4;
+}
+
+.ai-subheading .highlight {
+  font-weight: 700;
+}
+
+/* Description */
+.ai-description {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #ddd;
+  line-height: 1.8;
+}

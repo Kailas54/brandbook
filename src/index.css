@@ -6,6 +6,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Fugaz+One&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Birthstone&display=swap');
 
 body{
   margin: 0;
@@ -20,12 +21,11 @@ body{
 
 .heading-container {
   position: absolute;
-  margin-top: 380px;
-  margin-left: 470px;
+  margin-top: 320px;
+  margin-left: 350px;
   text-align:left;
   width: 520px;
   height: 200px;
-  
   z-index: 100;
 }
 
@@ -34,18 +34,21 @@ body{
   font-size: 4.5rem;
   color: #f6f9fb;
   font-family: "Josefin Sans", sans-serif;
+  text-shadow: 0px 0px 10px rgb(0, 255, 255);
+
   font-optical-sizing: auto;
   font-weight: 200;
   font-style: normal;
   padding-left: 10px;
   font-stretch: condensed;
   position: relative;
+  line-height: 1.2;
 
 }
 .subheading{
   font-size: 1.5rem;
-  color: #fff;
-  font-family: "Montserrat", sans-serif;
+  color: #83d5f1;
+  font-family: "Josefin Sans", sans-serif;
   font-weight: 400;
   padding-left: 10px;
   bottom: 50px;
@@ -196,22 +199,26 @@ position: absolute;
 
 .company-title{
   
-  color: #1bb8d8;
-  font-family: sans-serif;
+  color: #e7eeef;
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 1.5em;
+  font-weight: 600;
+  text-shadow: 0px 0px 5px rgb(0, 255, 255);
 }
 
 
 .about-description{
-  color: #fff;
-  font-family: "Roboto", sans-serif;
+  color: #ffffff;
+  font-family: "Josefin Sans", sans-serif;
   font-size: 1.2em;
   text-align: center;
   font-weight: 400;
-  margin-top: 200px;
+  margin-top: -500px;
   line-height: 1.6;
   text-align: justify;
   max-width: 350px;
-  margin-left: 200px;
+  margin-left: 100px;
   z-index: -100;
+  margin-bottom: 300px;
 }
 

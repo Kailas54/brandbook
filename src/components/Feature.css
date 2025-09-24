@@ -1,0 +1,30 @@
+/* Container */
+.featured-container {
+  background: #000; /* black background */
+
+  text-align: center;
+}
+
+/* Main Heading */
+.featured-heading {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+  font-family: "Newsreader", serif; /* you can swap for your font */
+}
+
+/* Gradient text for "Featured" */
+.gradient-text {
+  background-color: #00ffff;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subheading */
+.featured-subheading {
+  font-size: 1.5rem;
+  color: #ddd;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
