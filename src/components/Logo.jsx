@@ -13,24 +13,34 @@ export default function Logo(props) {
   const targetYRef = useRef(0);
   const timerRef = useRef(null);
 
+  // Set initial position and baseY
   useEffect(() => {
     if (props.position) {
       setBaseY(props.position[1]);
       targetYRef.current = props.position[1];
       if (group.current) group.current.position.y = props.position[1];
     }
+
+    // Ensure model always renders in front
+    if (group.current) {
+      group.current.renderOrder = 999; // High render order
+      group.current.traverse((child) => {
+        if (child.isMesh) {
+          child.material.depthTest = false; // Always render on top
+        }
+      });
+    }
   }, [props.position]);
 
+  // Smooth animation for Y position
   useFrame(() => {
     if (!group.current || !animating) return;
 
     const currentY = group.current.position.y;
     const targetY = targetYRef.current;
 
-    // Smooth lerp
     group.current.position.y = THREE.MathUtils.lerp(currentY, targetY, 0.05);
 
-    // Stop animating only when close enough
     if (Math.abs(currentY - targetY) < 0.001) {
       group.current.position.y = targetY;
       setAnimating(false);
@@ -80,6 +90,7 @@ export default function Logo(props) {
       {...props}
       onPointerEnter={handlePointerEnter}
       onPointerLeave={handlePointerLeave}
+      renderOrder={999} // Ensure it's drawn on top
     />
   );
 }

@@ -3,9 +3,9 @@ import "./Solutions.css";
 
 const AiSolutions = () => {
   return (
-    <section className="ai-container">
-      <h2 className="ai-heading">
-        <span className="gradient-text">AI-Powered</span> Solutions.
+    <section className="mt-[900px]">
+      <h2 className="text-[aliceblue] text-3xl -mt-[500px] text-left font-[surgena] ml-[50%]">
+        <span className="bg-gradient-to-r from-[#13B79C] via-[#08a9ee] bg-clip-text text-transparent">AI-Powered</span> Solutions.
       </h2>
 
       <h3 className="ai-subheading">

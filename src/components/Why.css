@@ -35,6 +35,7 @@
 .features-list {
   flex: 1;
   padding-left: 40px;
+  margin-top: -250px;
 }
 
 .features-list ul {
@@ -46,12 +47,13 @@
 .features-list li {
   display: flex;
   align-items: center;
-  margin-bottom: 25px;
+  margin-bottom: 15px;
   font-size: 1.1rem;
 }
 
 .icon {
   font-size: 1.5rem;
   margin-right: 15px;
+  font-family: "Gilroy-Light";
   /* You can replace this with an SVG icon or an icon font */
 }
